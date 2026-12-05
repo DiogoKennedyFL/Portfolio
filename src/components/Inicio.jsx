@@ -61,11 +61,11 @@ function Inicio() {
       />
       <div className="container py-5 py-lg-6">
         <h1 className="display-4 fw-bold mb-3">Diôgo Kennedy</h1>
-        <p className="lead p mb-4">
+        <p className="lead mb-4 ps-2">
           A Full Stack Web Developer
         </p>
         <a className="btn btn-primary btn-lg" href="#servicos">
-          Conheça os meus projetos!
+          Conheça os meus projetos
         </a>
       </div>
     </section>

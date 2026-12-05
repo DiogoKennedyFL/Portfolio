@@ -1,3 +1,7 @@
+import javascriptImage from '../images/javascript.png';
+import mongodbImage from '../images/mongodb.png';
+import nodejsImage from '../images/nodejs.png';
+import reactImage from '../images/react.png';
 import '../styles/Stacks.css';
 
 function Sobre() {
@@ -6,14 +10,15 @@ function Sobre() {
       <div className="about-container">
         <div className="about-content">
           <div className="about-heading">
-            <h2>Sobre mim</h2>
+            <h2>Principais Stacks</h2>
           </div>
           <div className="about-description">
-            <p>
-              Acreditamos que bons resultados começam com escuta, colaboração
-              e atenção aos detalhes. Nosso objetivo é entender cada desafio
-              e construir soluções simples, úteis e feitas para pessoas.
-            </p>
+            <div className="stack-logos">
+              <img src={javascriptImage} alt="JavaScript" />
+              <img src={mongodbImage} alt="MongoDB" />
+              <img src={nodejsImage} alt="Node.js" />
+              <img src={reactImage} alt="React" />
+            </div>
           </div>
         </div>
       </div>
