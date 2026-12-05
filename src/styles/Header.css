@@ -1,0 +1,13 @@
+.site-brand {
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-brand:hover {
+  color: #c9c4e8;
+}

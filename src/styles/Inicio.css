@@ -1,0 +1,39 @@
+.home-section {
+  background: linear-gradient(135deg, #000614 0%, #010038 55%, #130038 100%);
+}
+
+.home-box {
+  max-width: 860px;
+  margin: 0 auto;
+  color: #f1f0fa;
+  background: linear-gradient(120deg, #010038 0%, #130038 60%, #260038 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.28);
+}
+
+.home-box .badge {
+  color: #ffffff !important;
+  background-color: #002338 !important;
+}
+
+.home-box .btn-primary {
+  color: #ffffff;
+  background-color: #002338;
+  border-color: #002338;
+}
+
+.home-box .btn-primary:hover {
+  background-color: #010038;
+  border-color: #010038;
+}
+
+.home-box .lead {
+  max-width: 620px;
+}
+
+@media (min-width: 992px) {
+  .home-section .py-lg-6 {
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+  }
+}

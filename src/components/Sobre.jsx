@@ -1,3 +1,5 @@
+import '../styles/Sobre.css';
+
 function Sobre() {
   return (
     <section className="about-section" id="sobre">

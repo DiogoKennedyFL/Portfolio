@@ -1,3 +1,5 @@
+import '../styles/Inicio.css';
+
 function Inicio() {
   return (
     <section className="content-section home-section" id="inicio">

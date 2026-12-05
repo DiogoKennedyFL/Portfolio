@@ -1,0 +1,39 @@
+.services-section {
+  background: linear-gradient(135deg, #000614 0%, #002338 45%, #010038 100%);
+}
+
+.service-box {
+  color: #f1f0fa;
+  background: linear-gradient(145deg, #010038 0%, #130038 55%, #260038 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.24);
+}
+
+.service-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #002338, #260038);
+}
+
+@media (min-width: 992px) and (hover: hover) {
+  .service-box {
+    transition:
+      transform 300ms ease,
+      box-shadow 300ms ease;
+  }
+
+  .service-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 1.25rem 3.5rem rgba(0, 0, 0, 0.36);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-box {
+    transition: none;
+  }
+}

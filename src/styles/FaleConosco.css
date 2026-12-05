@@ -1,0 +1,32 @@
+.contact-section {
+  background: linear-gradient(135deg, #002338 0%, #000614 55%, #010038 100%);
+}
+
+.contact-box {
+  color: #f1f0fa;
+  padding: 100px;
+  background: linear-gradient(120deg, #002338 0%, #010038 55%, #130038 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.28);
+}
+
+.contact-box .section-kicker {
+  color: #c9c4e8;
+}
+
+.contact-box .btn-dark {
+  color: #ffffff;
+  background-color: #260038;
+  border-color: #260038;
+}
+
+.contact-box .btn-dark:hover {
+  background-color: #130038;
+  border-color: #130038;
+}
+
+@media (max-width: 767px) {
+  .contact-box {
+    padding: 32px 24px;
+  }
+}

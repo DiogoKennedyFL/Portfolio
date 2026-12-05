@@ -1,3 +1,4 @@
+import '../styles/Servicos.css';
 import servicos from './servicos.js';
 
 function Servicos() {

@@ -1,3 +1,5 @@
+import '../styles/FaleConosco.css';
+
 function FaleConosco() {
   return (
     <section className="content-section contact-section" id="contato">
