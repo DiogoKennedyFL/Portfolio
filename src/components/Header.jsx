@@ -3,7 +3,7 @@ import '../styles/Header.css';
 function Header() {
   return (
     <header>
-      <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+      <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
         <div className="container">
           <a className="site-brand" href="#inicio">
             Diôgo Kennedy
