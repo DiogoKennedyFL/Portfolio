@@ -40,7 +40,7 @@ function Header() {
               </li>
               <li className="nav-item ms-lg-2">
                 <a className="btn btn-primary" href="#contato">
-                  Fale conosco
+                  Contato
                 </a>
               </li>
             </ul>

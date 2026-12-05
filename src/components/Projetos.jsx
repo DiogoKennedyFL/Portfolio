@@ -1,7 +1,7 @@
-import '../styles/Servicos.css';
+import '../styles/Projetos.css';
 import servicos from './servicos.js';
 
-function Servicos() {
+function Projetos() {
   return (
     <section className="content-section services-section" id="servicos">
       <div className="container py-5">
@@ -26,4 +26,4 @@ function Servicos() {
   );
 }
 
-export default Servicos;
+export default Projetos;

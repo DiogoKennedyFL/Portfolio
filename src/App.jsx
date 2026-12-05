@@ -1,8 +1,8 @@
 import Header from './components/Header.jsx';
 import Inicio from './components/Inicio.jsx';
 import Sobre from './components/Sobre.jsx';
-import Servicos from './components/Servicos.jsx';
-import FaleConosco from './components/FaleConosco.jsx';
+import Projetos from './components/Projetos.jsx';
+import Contato from './components/Contato.jsx';
 
 function App() {
   return (
@@ -11,8 +11,8 @@ function App() {
       <main>
         <Inicio />
         <Sobre />
-        <Servicos />
-        <FaleConosco />
+        <Projetos />
+        <Contato />
       </main>
     </>
   );

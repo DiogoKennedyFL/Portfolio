@@ -6,8 +6,7 @@ function Sobre() {
       <div className="about-container">
         <div className="about-content">
           <div className="about-heading">
-            <span className="section-kicker">Quem somos</span>
-            <h2>Sobre nós</h2>
+            <h2>Sobre mim</h2>
           </div>
           <div className="about-description">
             <p>

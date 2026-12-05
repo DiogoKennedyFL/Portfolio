@@ -1,6 +1,6 @@
 import '../styles/FaleConosco.css';
 
-function FaleConosco() {
+function Contato() {
   return (
     <section className="content-section contact-section" id="contato">
       <div className="container py-5">
@@ -8,7 +8,7 @@ function FaleConosco() {
           <div className="row align-items-center g-4">
             <div className="col-lg-7">
               <span className="section-kicker">Vamos conversar?</span>
-              <h2 className="display-6 fw-bold mt-2">Fale conosco</h2>
+              <h2 className="display-6 fw-bold mt-2">Contato</h2>
               <p className="mb-0">
                 <p>
                   Email: diogokennedyfernandesdelima@gmail.com
@@ -36,4 +36,4 @@ function FaleConosco() {
   );
 }
 
-export default FaleConosco;
+export default Contato;
