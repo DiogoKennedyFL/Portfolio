@@ -1,11 +1,29 @@
+import { useEffect, useState } from 'react';
 import '../styles/Header.css';
 
 function Header() {
+  const [activeHref, setActiveHref] = useState(
+    () => window.location.hash || '#inicio',
+  );
+
+  useEffect(() => {
+    const syncActiveLink = () => {
+      setActiveHref(window.location.hash || '#inicio');
+    };
+
+    window.addEventListener('hashchange', syncActiveLink);
+    return () => window.removeEventListener('hashchange', syncActiveLink);
+  }, []);
+
   return (
     <header>
       <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
         <div className="container">
-          <a className="site-brand" href="#inicio">
+          <a
+            className="site-brand"
+            href="#inicio"
+            onClick={() => setActiveHref('#inicio')}
+          >
             Diôgo Kennedy
           </a>
 
@@ -24,17 +42,32 @@ function Header() {
           <div className="collapse navbar-collapse" id="headerMenu">
             <ul className="navbar-nav ms-auto align-items-lg-center gap-lg-2">
               <li className="nav-item">
-                <a className="nav-link active" aria-current="page" href="#inicio">
+                <a
+                  className={`nav-link${activeHref === '#inicio' ? ' active' : ''}`}
+                  aria-current={activeHref === '#inicio' ? 'page' : undefined}
+                  href="#inicio"
+                  onClick={() => setActiveHref('#inicio')}
+                >
                   Início
                 </a>
               </li>
               <li className="nav-item">
-                <a className="nav-link" href="#sobre">
+                <a
+                  className={`nav-link${activeHref === '#sobre' ? ' active' : ''}`}
+                  aria-current={activeHref === '#sobre' ? 'page' : undefined}
+                  href="#sobre"
+                  onClick={() => setActiveHref('#sobre')}
+                >
                   Sobre
                 </a>
               </li>
               <li className="nav-item">
-                <a className="nav-link" href="#servicos">
+                <a
+                  className={`nav-link${activeHref === '#servicos' ? ' active' : ''}`}
+                  aria-current={activeHref === '#servicos' ? 'page' : undefined}
+                  href="#servicos"
+                  onClick={() => setActiveHref('#servicos')}
+                >
                   Serviços
                 </a>
               </li>

@@ -1,4 +1,4 @@
-import '../styles/FaleConosco.css';
+import '../styles/Contato.css';
 
 function Contato() {
   return (

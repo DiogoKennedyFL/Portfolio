@@ -8,6 +8,16 @@
   transition: color 0.5s ease;
 }
 
-.site-brand:hover {
-  color: #fffc2d;
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.55);
+  transition: color 0.2s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #ffffff;
+}
+
+.navbar-dark .navbar-nav .nav-link:not(.active):hover,
+.navbar-dark .navbar-nav .nav-link:not(.active):focus {
+  color: rgba(255, 255, 255, 0.55);
 }

@@ -1,6 +1,8 @@
 .about-section {
-  /*background: linear-gradient(135deg, #010038 0%, #130038 52%, #000614 100%);*/
   background: black;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
 }
 
 .about-container {
