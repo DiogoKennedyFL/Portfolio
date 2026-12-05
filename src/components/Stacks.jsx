@@ -1,4 +1,4 @@
-import '../styles/Sobre.css';
+import '../styles/Stacks.css';
 
 function Sobre() {
   return (

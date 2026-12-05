@@ -1,6 +1,6 @@
 import Header from './components/Header.jsx';
 import Inicio from './components/Inicio.jsx';
-import Sobre from './components/Sobre.jsx';
+import Stacks from './components/Stacks.jsx';
 import Projetos from './components/Projetos.jsx';
 import Contato from './components/Contato.jsx';
 
@@ -10,7 +10,7 @@ function App() {
       <Header />
       <main>
         <Inicio />
-        <Sobre />
+        <Stacks />
         <Projetos />
         <Contato />
       </main>
