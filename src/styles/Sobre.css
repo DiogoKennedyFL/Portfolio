@@ -1,11 +1,12 @@
 .about-section {
-  background: linear-gradient(135deg, #010038 0%, #130038 52%, #000614 100%);
+  /*background: linear-gradient(135deg, #010038 0%, #130038 52%, #000614 100%);*/
+  background: black;
 }
 
 .about-container {
   max-width: 1140px;
   margin: 0 auto;
-  padding: 150px 24px;
+  padding: 100px 24px;
 }
 
 .about-content {
@@ -14,8 +15,6 @@
   align-items: center;
   gap: 32px;
   color: #f1f0fa;
-  background: linear-gradient(120deg, #130038 0%, #260038 100%);
-  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.24);
   padding: clamp(24px, 5vw, 56px);
 }
 

@@ -5,9 +5,6 @@
 .contact-box {
   color: #f1f0fa;
   padding: 100px;
-  background: linear-gradient(120deg, #002338 0%, #010038 55%, #130038 100%);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.28);
 }
 
 .contact-box .section-kicker {

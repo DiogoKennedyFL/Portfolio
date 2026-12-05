@@ -1,4 +1,7 @@
 .home-section {
+  display: flex;
+  align-items: center;
+  min-height: 90vh;
   background: linear-gradient(135deg, #000614 0%, #010038 55%, #130038 100%);
 }
 
