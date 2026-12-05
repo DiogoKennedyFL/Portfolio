@@ -26,7 +26,7 @@ function Contato() {
             </div>
             <div className="col-lg-5 text-lg-end">
               <a className="btn btn-dark btn-lg" href="#servicos">
-                Conheça os serviços
+                Conheça os meus projetos
               </a>
             </div>
         </div>
