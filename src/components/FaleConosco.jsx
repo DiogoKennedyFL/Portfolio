@@ -10,8 +10,18 @@ function FaleConosco() {
               <span className="section-kicker">Vamos conversar?</span>
               <h2 className="display-6 fw-bold mt-2">Fale conosco</h2>
               <p className="mb-0">
-                Conte um pouco sobre sua ideia ou projeto. Será um prazer
-                conhecer o que você está planejando.
+                <p>
+                  Email: diogokennedyfernandesdelima@gmail.com
+                </p>
+                <p>
+                  Whatsapp: +55 (85) 98963-8780
+                </p>
+                <p>
+                  GitHub: https://github.com/DiogoKennedyFL
+                </p>
+                <p>
+                  Linkedin: https://www.linkedin.com/in/diogo-kennedy/
+                </p>
               </p>
             </div>
             <div className="col-lg-5 text-lg-end">
