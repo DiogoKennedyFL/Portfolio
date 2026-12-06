@@ -4,6 +4,7 @@
   background: linear-gradient(135deg, #000614 0%, #002338 45%, #010038 100%);
   min-height: 100vh;
   padding: 30px 0px 30px 0px;
+  overflow: hidden;
 }
 
 .services-particles {

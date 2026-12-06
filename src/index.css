@@ -64,6 +64,7 @@ body {
 .content-section h2,
 .content-section h3 {
   color: #ffffff;
+  text-transform: uppercase;
 }
 
 .section-kicker {

@@ -17,7 +17,7 @@ function Header() {
 
   return (
     <header>
-      <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+      <nav className="navbar navbar-expand-lg navbar-dark site-navbar fixed-top">
         <div className="container">
           <a
             className="site-brand"
