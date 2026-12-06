@@ -2,7 +2,7 @@
 
 Desenvolvi o meu portfólio pessoal para apresentar de maneira clara os meus principais projetos, tecnologias utilizadas e experiências na área de desenvolvimento web!
 
-**Acesse o projeto** **[Aqui](https://vercel.app):**
+**Acesse o projeto** **[aqui](https://vercel.app)!**
 
 ---
 
