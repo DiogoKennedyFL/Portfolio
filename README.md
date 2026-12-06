@@ -1,5 +1,3 @@
-## 🔗 Veja o Portfólio Online: ([https://vercel.app](https://portfolio-amber-pi-20.vercel.app/))
-=======
 # Portfólio
 
 Desenvolvi o meu portfólio pessoal para apresentar de maneira clara os meus principais projetos, tecnologias utilizadas e experiências na área de desenvolvimento web!
