@@ -64,7 +64,7 @@ function Inicio() {
         <p className="lead mb-4 ps-2">
           A Full Stack Web Developer
         </p>
-        <a className="btn btn-primary btn-lg" href="#servicos">
+        <a className="btn btn-primary btn-lg" href="#projetos">
           Conheça os meus projetos
         </a>
       </div>

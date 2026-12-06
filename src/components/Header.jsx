@@ -58,20 +58,20 @@ function Header() {
                   href="#sobre"
                   onClick={() => setActiveHref('#sobre')}
                 >
-                  Sobre
+                  Stacks
                 </a>
               </li>
               <li className="nav-item">
                 <a
-                  className={`nav-link${activeHref === '#servicos' ? ' active' : ''}`}
-                  aria-current={activeHref === '#servicos' ? 'page' : undefined}
-                  href="#servicos"
-                  onClick={() => setActiveHref('#servicos')}
+                  className={`nav-link${activeHref === '#projetos' ? ' active' : ''}`}
+                  aria-current={activeHref === '#projetos' ? 'page' : undefined}
+                  href="#projetos"
+                  onClick={() => setActiveHref('#projetos')}
                 >
-                  Serviços
+                  Projetos
                 </a>
               </li>
-              <li className="nav-item ms-lg-2">
+              <li className="nav-item mt-2 mt-lg-0 ms-lg-2">
                 <a className="btn btn-primary" href="#contato">
                   Contato
                 </a>

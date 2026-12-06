@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import Particles from '@tsparticles/react';
 import '../styles/Projetos.css';
-import servicos from './servicos.js';
+import projetos from './projetos.js';
 
 function Projetos() {
   const particlesOptions = useMemo(
@@ -39,10 +39,10 @@ function Projetos() {
   );
 
   return (
-    <section className="content-section services-section" id="servicos">
+    <section className="content-section projects-section" id="projetos">
       <Particles
-        id="servicos-particles"
-        className="services-particles"
+        id="projetos-particles"
+        className="projects-particles"
         options={particlesOptions}
       />
       <div className="container py-5">
@@ -51,12 +51,12 @@ function Projetos() {
         </div>
 
         <div className="row g-3 g-lg-4">
-          {servicos.map((servico) => (
-            <div className="col-12 col-md-6 col-lg-4" key={servico.numero}>
-              <article className="service-box h-100 rounded-4 p-4">
-                <span className="service-number">{servico.numero}</span>
-                <h3 className="h4 fw-bold mt-4">{servico.titulo}</h3>
-                <p className="mb-0">{servico.descricao}</p>
+          {projetos.map((projeto) => (
+            <div className="col-12 col-md-6 col-lg-4" key={projeto.numero}>
+              <article className="project-box h-100 rounded-4 p-4">
+                <span className="project-number">{projeto.numero}</span>
+                <h3 className="h4 fw-bold mt-4">{projeto.titulo}</h3>
+                <p className="mb-0">{projeto.descricao}</p>
               </article>
             </div>
           ))}

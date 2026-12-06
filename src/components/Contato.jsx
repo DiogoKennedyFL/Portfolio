@@ -14,7 +14,6 @@ function Contato() {
                   Email: diogokennedyfernandesdelima@gmail.com
                 </p>
                 <p>
-                  Whatsapp: +55 (85) 98963-8780
                 </p>
                 <p>
                   GitHub: https://github.com/DiogoKennedyFL
@@ -25,7 +24,7 @@ function Contato() {
               </p>
             </div>
             <div className="col-lg-5 text-lg-end">
-              <a className="btn btn-dark btn-lg" href="#servicos">
+              <a className="btn btn-dark btn-lg" href="#projetos">
                 Conheça os meus projetos
               </a>
             </div>

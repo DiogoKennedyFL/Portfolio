@@ -1,4 +1,4 @@
-const servicos = [
+const projetos = [
   {
     numero: '01',
     titulo: 'Planejamento',
@@ -19,4 +19,4 @@ const servicos = [
   },
 ];
 
-export default servicos;
+export default projetos;
