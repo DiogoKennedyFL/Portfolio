@@ -1,21 +1,21 @@
 const projetos = [
   {
     numero: '01',
-    titulo: 'Planejamento',
+    titulo: 'nomeProjeto1',
     descricao:
-      'Organizamos objetivos e prioridades para transformar ideias em um caminho claro.',
+      'descricao1.',
   },
   {
     numero: '02',
-    titulo: 'Desenvolvimento',
+    titulo: 'nomeProjeto2',
     descricao:
-      'Criamos soluções digitais funcionais, acessíveis e adaptadas às suas necessidades.',
+      'descricao2.',
   },
   {
     numero: '03',
-    titulo: 'Acompanhamento',
+    titulo: 'nomeProjeto3',
     descricao:
-      'Apoiamos cada etapa para que seu projeto continue evoluindo com confiança.',
+      'descricao3.',
   },
 ];
 

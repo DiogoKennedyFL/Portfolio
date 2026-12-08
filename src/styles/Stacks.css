@@ -3,6 +3,7 @@
   min-height: 30vh;
   display: flex;
   align-items: stretch;
+  scroll-margin-top: 5rem;
   padding-top: 10px
 }
 

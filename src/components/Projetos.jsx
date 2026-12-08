@@ -54,8 +54,8 @@ function Projetos() {
           {projetos.map((projeto) => (
             <div className="col-12 col-md-6 col-lg-4" key={projeto.numero}>
               <article className="project-box h-100 rounded-4 p-4">
-                <span className="project-number">{projeto.numero}</span>
                 <h3 className="h4 fw-bold mt-4">{projeto.titulo}</h3>
+                <p><strong>(Comentário: usar iframe, video ou imagem)</strong></p>
                 <p className="mb-0">{projeto.descricao}</p>
               </article>
             </div>
