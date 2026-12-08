@@ -19,5 +19,5 @@ Desenvolvi o meu portfólio pessoal para apresentar de maneira clara os meus pri
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 Desenvolvido por **Diôgo Kennedy** — [LinkedIn](https://www.linkedin.com/in/diogo-kennedy/)
